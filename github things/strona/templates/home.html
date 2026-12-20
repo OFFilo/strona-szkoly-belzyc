@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Home</h1>
+
+<button class="btn btn-primary">Click</button>
+
+<img class="img-fluid" src="{{ url_for('static', filename='images/koperek.jpe')}}" />
+
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">addres Email</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">Nigdzie nie udostępniamy twoich danych osobowych</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Hasło</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-field">
+    <input type="checkbox" id="exampleCheck1" class="check">
+    <label for="exampleCheck1">Zapamiętaj mnie</label>
+  </div>
+  <button type="submit" class="btn-solid theme-primary">Submit</button>
+</form>
+{% endblock %}
